@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I'm Sorry, Love...</title>
+  <meta name="description" content="A space to clear the air, share my heart, and bridge the gap between us.">
+  <meta name="theme-color" content="#3d0000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%8C%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=EB+Garamond:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="app">
+
+    <!-- 1 · Beranda -->
+    <section class="page page--center" id="page-1" data-page="1" aria-labelledby="t1">
+      <h1 class="title title--xl" id="t1" tabindex="-1">Maaf ya, Sayang...</h1>
+      <p class="lead">Ruang kecil buat aku cerita isi hatiku malam ini, sebelum kita ngobrol langsung besok.</p>
+      <a class="btn btn--navy" href="#/2">Start</a>
+    </section>
+
+    <!-- 2 · Amplop -->
+    <section class="page page--center" id="page-2" data-page="2" aria-label="Surat untukmu">
+      <div class="envelope">
+        <img src="assets/images/page2.png" alt="Sebuah amplop tertutup" width="799" height="549">
+        <a class="btn envelope__read" href="#/3">Read</a>
+      </div>
+      <a class="btn" href="#/9">I need more time</a>
+    </section>
+
+    <!-- 3 · Surat -->
+    <section class="page page--letter" id="page-3" data-page="3" aria-labelledby="t3">
+      <h1 class="title" id="t3" tabindex="-1">Maaf ya, Sayang...</h1>
+
+      <article class="letter">
+        <p>Aku bikin web kecil ini malem ini bukan karena mau ngeles, ngehindar, atau cari-cari alasan sama sekali, tapi beneran karena aku pengen kamu tau seberapa besar rasa sayangku ke kamu sekarang. Aku ngerti banget kalau sikapku akhir-akhir ini bikin kamu kecewa, ngerasa nggak nyaman, dan bikin ada jarak di antara kita. Aku nggak mau muter-muter pake kata-kata yang malah bikin kamu makin sakit hati atau makin bingung lewat chat.</p>
+        <p>Sesuai janji aku, besok kita ketemu dan ngobrol langsung dari hati ke hati, dan di situ aku bakal jelasin semuanya sejujur-jujurnya ke kamu tanpa ada yang aku tutup-tutupin lagi. Aku tau ini nggak gampang buat kamu denger, dan aku juga tau aku udah bikin kamu ngerasa nggak enak hati. Tapi aku beneran mau tanggung jawab sama omonganku besok, nggak mau lari ke mana-mana. Jujur aja, buatku kamu tuh tetep yang paling aku sayang dan nggak pernah terganti. Apa pun rasa marah, kecewa, sedih, atau ganjalan yang lagi kamu rasain malem ini, aku terima dan aku hargai banget karena memang wajar banget kamu ngerasa kayak gitu. Aku nggak maksa kamu buat langsung ilangin rasa itu malem ini juga.</p>
+        <p>Aku cuma berharap malem ini kamu mau baca isi hatiku ini sampe abis dan ngasih sedikit ruang dulu, biar besok kita bisa duduk bareng, saling dengerin, dan nyelesaiin semuanya baik-baik. Aku tetep di sini, sayang banget sama kamu, dan beneran nunggu waktu kita ngobrol besok.</p>
+        <p class="letter__sign">With all my love,</p>
+        <p class="letter__sign">dims....</p>
+      </article>
+      <a class="btn" href="#/4">Continue</a>
+    </section>
+
+    <!-- 4 · Maukah memaafkan? -->
+    <section class="page page--center" id="page-4" data-page="4" aria-labelledby="t4">
+      <h1 class="title" id="t4" tabindex="-1">Besok kita ngobrol langsung ya, Sayang?</h1>
+      <div class="choice">
+        <a class="btn choice__yes" href="#/6">iya. besok kita ngobrol</a>
+        <img class="gif" src="assets/images/page4.gif" alt="" width="320" height="270">
+        <a class="btn choice__wait" href="#/5">I need more time</a>
+      </div>
+    </section>
+
+    <!-- 5 · Alright -->
+    <section class="page page--center" id="page-5" data-page="5" aria-labelledby="t5">
+      <h1 class="title" id="t5" tabindex="-1">Alright...</h1>
+      <img class="gif" src="assets/images/page5.gif" alt="" width="320" height="270" data-optional>
+      <a class="btn" href="#/8">Continue</a>
+    </section>
+
+    <!-- 6 · Yeeeees -->
+    <section class="page page--center" id="page-6" data-page="6" aria-labelledby="t6">
+      <h1 class="title" id="t6" tabindex="-1">Makasih ya udah mau buka...</h1>
+      <img class="gif" src="assets/images/page6.gif" alt="" width="320" height="214">
+      <a class="btn" href="#/7">Continue</a>
+    </section>
+
+    <!-- 7 · Janji -->
+    <section class="page page--center" id="page-7" data-page="7" aria-labelledby="t7">
+      <h1 class="title" id="t7" tabindex="-1">Aku janji bakal perbaiki semuanya..</h1>
+      <div class="duo">
+        <img class="gif" src="assets/images/page7.gif" alt="" width="304" height="264">
+        <p class="duo__text">Aku sayang banget sama kamu.</p>
+      </div>
+      <a class="btn" id="back-to-wa">Back</a>
+    </section>
+
+    <!-- 8 · Tidak akan berhenti -->
+    <section class="page page--center" id="page-8" data-page="8" aria-labelledby="t8">
+      <h1 class="title" id="t8" tabindex="-1">Nggak apa-apa, ambil waktumu dulu ya.</h1>
+      <div class="duo">
+        <img class="gif" src="assets/images/page8.gif" alt="" width="320" height="270" data-optional>
+        <p class="duo__text">Aku sayang banget sama kamu, dan aku tetep nunggu kabarmu buat ngobrol besok.</p>
+      </div>
+      <a class="btn" href="#/3">Back</a>
+    </section>
+
+    <!-- 9 · Butuh waktu -->
+    <section class="page page--center" id="page-9" data-page="9" aria-labelledby="t9">
+      <h1 class="title" id="t9" tabindex="-1">Take all the time you need to process, love</h1>
+      <div class="duo duo--reverse">
+        <p class="duo__text">I Love You, Love!</p>
+        <img class="gif" src="assets/images/page9.gif" alt="" width="320" height="270">
+      </div>
+      <a class="btn" href="#/1">Back</a>
+    </section>
+
+  </main>
+
+  <!-- Lagu lokal: taruh file lagunya di assets/audio/song.mp3 (boleh .ogg/.wav juga, sesuaikan src) -->
+  <audio id="bgm" src="assets/audio/song.mp3" loop preload="auto"></audio>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
